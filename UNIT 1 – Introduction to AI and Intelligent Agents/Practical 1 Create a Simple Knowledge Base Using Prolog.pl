@@ -1,7 +1,7 @@
 % Facts
 student(rahul).
 student(amit).
-student(saurabh).
+student(shailesh).
 
 course(java).
 course(python).
@@ -9,7 +9,7 @@ course(python).
 % Relationships
 enrolled(rahul, java).
 enrolled(amit, python).
-enrolled(saurabh, java).
+enrolled(shailesh, java).
 
 % Rules
 studies(X, Y) :-
@@ -17,5 +17,5 @@ studies(X, Y) :-
 
 % Queries
 % ?- student(rahul).
-% ?- enrolled(saurabh, java).
+% ?- enrolled(shailesh, java).
 % ?- studies(amit, python).
